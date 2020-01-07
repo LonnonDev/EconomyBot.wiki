@@ -1,1 +1,1 @@
-[Home](https://github.com/LonnonjamesD/EconomyBot/wiki)
+[Home page](https://github.com/LonnonjamesD/EconomyBot/wiki) 
