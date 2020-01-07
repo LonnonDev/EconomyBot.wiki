@@ -1,10 +1,10 @@
 # Setup
 ## Table of Contents
-1. [Requirements](https://github.com/LonnonjamesD/EconomyBot/wiki/Getting-Started!#requirements)
-2. [How to setup the bot](https://github.com/LonnonjamesD/EconomyBot/wiki/Getting-Started!#how-to-setup-the-bot)
+- [Requirements](https://github.com/LonnonjamesD/EconomyBot/wiki/Getting-Started!#requirements)
+- [How to setup the bot](https://github.com/LonnonjamesD/EconomyBot/wiki/Getting-Started!#how-to-setup-the-bot)
   - [Token Setup](https://github.com/LonnonjamesD/EconomyBot/wiki/Getting-Started!#token-setup)
   - [Database Setup](https://github.com/LonnonjamesD/EconomyBot/wiki/Getting-Started!#database-setup)
-3. [How to run the bot](https://github.com/LonnonjamesD/EconomyBot/wiki/Getting-Started!#how-to-run-the-bot)
+- [How to run the bot](https://github.com/LonnonjamesD/EconomyBot/wiki/Getting-Started!#how-to-run-the-bot)
 
 ## Requirements
 - You must have Python 3.6 or later installed
