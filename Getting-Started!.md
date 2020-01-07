@@ -1,4 +1,11 @@
 # Setup
+## Table of Contents
+1. Requirements
+2. How to setup the bot
+  - Token Setup
+  - Database Setup
+3. How to run the bot
+
 ## Requirements
 - You must have Python 3.6 or later installed
 - Library's you'll need
